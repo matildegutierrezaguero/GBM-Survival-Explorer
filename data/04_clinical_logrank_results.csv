@@ -1,0 +1,25 @@
+Variable,Comparison,test,p_value,test_statistic
+Sex,Female vs Male,log-rank,0.6068685269542542,0.2647602085783809
+AgeGroup,<60 vs >=60,log-rank,4.2067323026078516e-12,48.02568003474212
+therapy_top3,Global,multivariate log-rank,1.6077067233044354e-61,285.17425826394174
+therapy_top3,"Other therapy vs TMZ Chemoradiation, TMZ Chemo",log-rank,0.009553672534776712,6.716279447414824
+therapy_top3,"Other therapy vs Standard Radiation, TMZ Chemo",log-rank,1.777901282584681e-05,18.413540233627845
+therapy_top3,Other therapy vs Unspecified Radiation,log-rank,6.508956366997646e-26,110.81099922805772
+therapy_top3,"TMZ Chemoradiation, TMZ Chemo vs Standard Radiation, TMZ Chemo",log-rank,0.0009032774998614732,11.016021177461377
+therapy_top3,"TMZ Chemoradiation, TMZ Chemo vs Unspecified Radiation",log-rank,4.485524908334022e-48,212.22789916063812
+therapy_top3,"Standard Radiation, TMZ Chemo vs Unspecified Radiation",log-rank,2.2589061450596417e-30,131.18220844465125
+IDH1_KM_group,Global,multivariate log-rank,0.0001305475730072549,20.54986516750148
+IDH1_KM_group,WT vs R132H,log-rank,0.0001161620027635116,14.853991220881536
+IDH1_KM_group,WT vs Unknown,log-rank,0.21803689114413619,1.5172449488979054
+IDH1_KM_group,WT vs Rare IDH1 subtype,log-rank,0.2018793430385643,1.6287260591774118
+IDH1_KM_group,R132H vs Unknown,log-rank,2.743489055390249e-06,21.98808107328793
+IDH1_KM_group,R132H vs Rare IDH1 subtype,log-rank,0.7108332364148596,0.13744611496083775
+IDH1_KM_group,Unknown vs Rare IDH1 subtype,log-rank,0.04352627784930301,4.074844279638279
+MGMT Status,Global,multivariate log-rank,0.011608789385679767,8.911985524243565
+MGMT Status,UNMETHYLATED vs Unknown,log-rank,0.08205337923096902,3.02375294779984
+MGMT Status,UNMETHYLATED vs METHYLATED,log-rank,0.001537164182260502,10.033527027529818
+MGMT Status,Unknown vs METHYLATED,log-rank,0.12715737362208407,2.326869456159915
+G_CIMP_group,non-G-CIMP vs G-CIMP,log-rank,8.110223028639595e-09,33.2485014339127
+Mutation_group,No recorded mutation vs At least one recorded mutation,log-rank,0.046827842797272,3.9515634054423416
+Burden_group,Lower mutation burden (bottom 75%) vs High mutation burden (top 25%),log-rank,0.03605326099812425,4.394583684285666
+Signature_group,Low signature score vs High signature score,log-rank,0.012407648723693616,6.251666957951178

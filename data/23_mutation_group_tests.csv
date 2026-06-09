@@ -1,0 +1,2 @@
+Outcome,Variable,Test,H_statistic,p_value,epsilon_squared,n_patients,n_groups,Interpretation
+Number_of_recorded_mutated_genes,Burden_group,Kruskal-Wallis,149.10184284711877,2.724452991441786e-34,0.5853827780518529,255,2,A significant p-value indicates that mutation burden differs across at least one group. Epsilon-squared estimates the magnitude of the group effect.

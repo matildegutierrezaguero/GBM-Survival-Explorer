@@ -1,0 +1,24 @@
+Variable,Group,n_patients,n_events,n_censored,KM_median_OS_months,observed_median_OS_months
+Sex,Female,209,161,48,14.8,9.3
+Sex,Male,332,256,76,13.7,11.25
+AgeGroup,<60,276,209,67,16.9,13.75
+AgeGroup,>=60,265,208,57,10.8,8.5
+therapy_top3,Other therapy,177,156,21,11.8,10.8
+therapy_top3,"Standard Radiation, TMZ Chemo",88,65,23,22.7,16.9
+therapy_top3,"TMZ Chemoradiation, TMZ Chemo",217,143,74,15.1,11.8
+therapy_top3,Unspecified Radiation,59,53,6,2.3,2.0
+IDH1_KM_group,R132H,28,15,13,35.4,17.1
+IDH1_KM_group,Rare IDH1 subtype,2,2,0,19.8,55.75
+IDH1_KM_group,Unknown,120,107,13,12.4,10.95
+IDH1_KM_group,WT,391,293,98,13.6,10.4
+MGMT Status,METHYLATED,169,115,54,16.9,9.7
+MGMT Status,UNMETHYLATED,179,131,48,12.6,9.7
+MGMT Status,Unknown,193,171,22,13.1,12.3
+G_CIMP_group,G-CIMP,42,26,16,38.8,21.4
+G_CIMP_group,non-G-CIMP,488,381,107,12.9,10.4
+Mutation_group,At least one recorded mutation,255,168,87,13.3,9.1
+Mutation_group,No recorded mutation,286,249,37,14.5,12.3
+Burden_group,High mutation burden (top 25%),68,49,19,11.5,7.8
+Burden_group,Lower mutation burden (bottom 75%),187,119,68,13.9,9.4
+Signature_group,High signature score,76,49,27,10.6,7.699999999999999
+Signature_group,Low signature score,75,50,25,14.9,11.8

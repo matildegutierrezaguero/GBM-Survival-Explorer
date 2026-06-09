@@ -1,0 +1,7 @@
+Item,Value
+Clinical cohort,541
+Variables in app dataset,26
+Endpoint,Overall Survival
+Time variable,Overall Survival (Months)
+Event variable,event
+Top signature,DURANTE_ADULT_OLFACTORY_NEUROEPITHELIUM_RESPIRATORY_COLUMNAR_CELLS

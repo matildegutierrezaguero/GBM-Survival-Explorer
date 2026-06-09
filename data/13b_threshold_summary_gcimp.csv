@@ -1,0 +1,6 @@
+Criterion,Number_of_genes
+Nominal p < 0.05,1280
+BH adjusted p < 0.05,723
+abs(log2FC) >= 1,1793
+BH < 0.05 and abs(log2FC) >= 1,703
+BH < 0.05 and abs(log2FC) >= 0.58,723
